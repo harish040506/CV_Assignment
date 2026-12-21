@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-20T22:39:54",
+  "source_aerial_image": "D:\\Project\\CV_Assignment\\assets\\aerial\\parking_facility_original.jpg",
+  "source_image_sha256": "e2256859eed68a34caa299e20ea51a5773b0116f713b6f66a8dcaa82a76938e2",
+  "source_image_size_bytes": 96292,
+  "source_image_dimensions": [
+    1000,
+    630
+  ],
+  "workflow_used": "Workflow B: Interactive Boundary + Digitally Embedded Markers (Processed Copy)",
+  "markers_digitally_embedded": true,
+  "aoi_image": "D:\\Project\\CV_Assignment\\assets\\aerial\\parking_facility_aoi.jpg",
+  "aoi_dimensions": [
+    875,
+    505
+  ],
+  "space_count": 20,
+  "logical_road_segments": [
+    "East-Link",
+    "Lower-East",
+    "Lower-West",
+    "Upper-East",
+    "Upper-West",
+    "West-Link"
+  ],
+  "road_segment_count": 6,
+  "entry_node": "ENTRANCE",
+  "exit_node": "EXIT",
+  "controlled_nodes": [
+    "W_N",
+    "W_S",
+    "E_N",
+    "E_S"
+  ],
+  "validated_by_user": true
+}

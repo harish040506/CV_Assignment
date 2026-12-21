@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-20T22:50:42",
+  "space_count": 2,
+  "spaces": [
+    {
+      "space_id": "A01",
+      "row": 0,
+      "col": 0,
+      "polygon": [
+        [
+          1097.0,
+          297.1
+        ],
+        [
+          1097.0,
+          324.1
+        ],
+        [
+          1.3,
+          325.0
+        ],
+        [
+          1.2,
+          298.0
+        ]
+      ],
+      "centroid": [
+        549.1,
+        311.0
+      ],
+      "orientation_deg": 0.1,
+      "width_px": 27.0,
+      "height_px": 1096.7,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_01",
+      "detection_source": "cv_detected",
+      "confidence": 0.618,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A02",
+      "row": 0,
+      "col": 1,
+      "polygon": [
+        [
+          1097.0,
+          324.1
+        ],
+        [
+          1097.0,
+          354.3
+        ],
+        [
+          1.3,
+          355.2
+        ],
+        [
+          1.3,
+          325.0
+        ]
+      ],
+      "centroid": [
+        549.1,
+        339.6
+      ],
+      "orientation_deg": 0.1,
+      "width_px": 30.2,
+      "height_px": 1096.7,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_02",
+      "detection_source": "cv_detected",
+      "confidence": 0.842,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    }
+  ]
+}

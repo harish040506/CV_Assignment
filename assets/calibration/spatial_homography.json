@@ -1,0 +1,50 @@
+{
+  "calibration_version": 1,
+  "target_space": "classic",
+  "updated_at": "2026-12-19T00:47:21",
+  "camera_resolution": [
+    1280,
+    720
+  ],
+  "source_image_dimensions": null,
+  "aoi_dimensions": null,
+  "reprojection_error_px": 0.0,
+  "condition_number": 5687.024200497878,
+  "camera_points": [
+    [
+      124.49998474121094,
+      99.6594009399414
+    ],
+    [
+      1124.5,
+      99.65937805175781
+    ],
+    [
+      1124.5,
+      579.6594848632812
+    ],
+    [
+      124.5,
+      579.659423828125
+    ]
+  ],
+  "facility_points": [
+    [
+      32.0,
+      108.0
+    ],
+    [
+      820.0,
+      108.0
+    ],
+    [
+      820.0,
+      688.0
+    ],
+    [
+      32.0,
+      688.0
+    ]
+  ],
+  "pixels_per_meter": null
+}

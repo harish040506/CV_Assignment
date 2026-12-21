@@ -1,0 +1,2250 @@
+{
+  "updated_at": "2026-12-18T21:35:13",
+  "space_count": 68,
+  "spaces": [
+    {
+      "space_id": "A01",
+      "row": 0,
+      "col": 0,
+      "polygon": [
+        [
+          66.6,
+          10.0
+        ],
+        [
+          138.8,
+          10.0
+        ],
+        [
+          138.8,
+          163.0
+        ],
+        [
+          66.6,
+          163.0
+        ]
+      ],
+      "centroid": [
+        102.7,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.2,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_01",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A02",
+      "row": 0,
+      "col": 1,
+      "polygon": [
+        [
+          138.8,
+          10.0
+        ],
+        [
+          210.4,
+          10.0
+        ],
+        [
+          210.4,
+          163.0
+        ],
+        [
+          138.8,
+          163.0
+        ]
+      ],
+      "centroid": [
+        174.6,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.6,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_02",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A03",
+      "row": 0,
+      "col": 2,
+      "polygon": [
+        [
+          210.4,
+          10.0
+        ],
+        [
+          282.4,
+          10.0
+        ],
+        [
+          282.4,
+          163.0
+        ],
+        [
+          210.4,
+          163.0
+        ]
+      ],
+      "centroid": [
+        246.4,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.9,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_03",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A04",
+      "row": 0,
+      "col": 3,
+      "polygon": [
+        [
+          282.4,
+          10.0
+        ],
+        [
+          354.6,
+          10.0
+        ],
+        [
+          354.6,
+          163.0
+        ],
+        [
+          282.4,
+          163.0
+        ]
+      ],
+      "centroid": [
+        318.5,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.3,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_04",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A05",
+      "row": 0,
+      "col": 4,
+      "polygon": [
+        [
+          354.6,
+          10.0
+        ],
+        [
+          427.8,
+          10.0
+        ],
+        [
+          427.8,
+          163.0
+        ],
+        [
+          354.6,
+          163.0
+        ]
+      ],
+      "centroid": [
+        391.2,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.1,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_05",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A06",
+      "row": 0,
+      "col": 5,
+      "polygon": [
+        [
+          427.8,
+          10.0
+        ],
+        [
+          500.2,
+          10.0
+        ],
+        [
+          500.2,
+          163.0
+        ],
+        [
+          427.8,
+          163.0
+        ]
+      ],
+      "centroid": [
+        464.0,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.4,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_06",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A07",
+      "row": 0,
+      "col": 6,
+      "polygon": [
+        [
+          500.2,
+          10.0
+        ],
+        [
+          573.6,
+          10.0
+        ],
+        [
+          573.6,
+          163.0
+        ],
+        [
+          500.2,
+          163.0
+        ]
+      ],
+      "centroid": [
+        536.9,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.4,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_07",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A08",
+      "row": 0,
+      "col": 7,
+      "polygon": [
+        [
+          573.6,
+          10.0
+        ],
+        [
+          646.4,
+          10.0
+        ],
+        [
+          646.4,
+          163.0
+        ],
+        [
+          573.6,
+          163.0
+        ]
+      ],
+      "centroid": [
+        610.0,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.8,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_08",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A09",
+      "row": 0,
+      "col": 8,
+      "polygon": [
+        [
+          646.4,
+          10.0
+        ],
+        [
+          720.2,
+          10.0
+        ],
+        [
+          720.2,
+          163.0
+        ],
+        [
+          646.4,
+          163.0
+        ]
+      ],
+      "centroid": [
+        683.3,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.7,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_09",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A10",
+      "row": 0,
+      "col": 9,
+      "polygon": [
+        [
+          720.2,
+          10.0
+        ],
+        [
+          792.5,
+          10.0
+        ],
+        [
+          792.5,
+          163.0
+        ],
+        [
+          720.2,
+          163.0
+        ]
+      ],
+      "centroid": [
+        756.3,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.3,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_10",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A11",
+      "row": 0,
+      "col": 10,
+      "polygon": [
+        [
+          792.5,
+          10.0
+        ],
+        [
+          865.6,
+          10.0
+        ],
+        [
+          865.6,
+          163.0
+        ],
+        [
+          792.5,
+          163.0
+        ]
+      ],
+      "centroid": [
+        829.0,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.1,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_11",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A12",
+      "row": 0,
+      "col": 11,
+      "polygon": [
+        [
+          865.6,
+          10.0
+        ],
+        [
+          937.8,
+          10.0
+        ],
+        [
+          937.8,
+          163.0
+        ],
+        [
+          865.6,
+          163.0
+        ]
+      ],
+      "centroid": [
+        901.7,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.2,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_12",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A13",
+      "row": 0,
+      "col": 12,
+      "polygon": [
+        [
+          937.8,
+          10.0
+        ],
+        [
+          1011.0,
+          10.0
+        ],
+        [
+          1011.0,
+          163.0
+        ],
+        [
+          937.8,
+          163.0
+        ]
+      ],
+      "centroid": [
+        974.4,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.2,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_13",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A14",
+      "row": 0,
+      "col": 13,
+      "polygon": [
+        [
+          1011.0,
+          10.0
+        ],
+        [
+          1082.5,
+          10.0
+        ],
+        [
+          1082.5,
+          163.0
+        ],
+        [
+          1011.0,
+          163.0
+        ]
+      ],
+      "centroid": [
+        1046.7,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.5,
+      "height_px": 153.0,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "U_14",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A15",
+      "row": 0,
+      "col": 14,
+      "polygon": [
+        [
+          1082.5,
+          10.0
+        ],
+        [
+          1153.9,
+          10.0
+        ],
+        [
+          1153.9,
+          163.0
+        ],
+        [
+          1082.5,
+          163.0
+        ]
+      ],
+      "centroid": [
+        1118.2,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.5,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_15",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A16",
+      "row": 0,
+      "col": 15,
+      "polygon": [
+        [
+          1153.9,
+          10.0
+        ],
+        [
+          1226.5,
+          10.0
+        ],
+        [
+          1226.5,
+          163.0
+        ],
+        [
+          1153.9,
+          163.0
+        ]
+      ],
+      "centroid": [
+        1190.2,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.6,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_16",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A17",
+      "row": 0,
+      "col": 16,
+      "polygon": [
+        [
+          1226.5,
+          10.0
+        ],
+        [
+          1297.8,
+          10.0
+        ],
+        [
+          1297.8,
+          163.0
+        ],
+        [
+          1226.5,
+          163.0
+        ]
+      ],
+      "centroid": [
+        1262.1,
+        86.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.2,
+      "height_px": 153.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_17",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A18",
+      "row": 1,
+      "col": 0,
+      "polygon": [
+        [
+          83.0,
+          362.0
+        ],
+        [
+          153.6,
+          362.0
+        ],
+        [
+          153.6,
+          511.0
+        ],
+        [
+          83.0,
+          511.0
+        ]
+      ],
+      "centroid": [
+        118.3,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 70.6,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_01",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A19",
+      "row": 1,
+      "col": 1,
+      "polygon": [
+        [
+          153.6,
+          362.0
+        ],
+        [
+          227.0,
+          362.0
+        ],
+        [
+          227.0,
+          511.0
+        ],
+        [
+          153.6,
+          511.0
+        ]
+      ],
+      "centroid": [
+        190.3,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.4,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_02",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A20",
+      "row": 1,
+      "col": 2,
+      "polygon": [
+        [
+          227.0,
+          362.0
+        ],
+        [
+          298.7,
+          362.0
+        ],
+        [
+          298.7,
+          511.0
+        ],
+        [
+          227.0,
+          511.0
+        ]
+      ],
+      "centroid": [
+        262.8,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.7,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_03",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A21",
+      "row": 1,
+      "col": 3,
+      "polygon": [
+        [
+          298.7,
+          362.0
+        ],
+        [
+          370.9,
+          362.0
+        ],
+        [
+          370.9,
+          511.0
+        ],
+        [
+          298.7,
+          511.0
+        ]
+      ],
+      "centroid": [
+        334.8,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.2,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_04",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A22",
+      "row": 1,
+      "col": 4,
+      "polygon": [
+        [
+          370.9,
+          362.0
+        ],
+        [
+          443.6,
+          362.0
+        ],
+        [
+          443.6,
+          511.0
+        ],
+        [
+          370.9,
+          511.0
+        ]
+      ],
+      "centroid": [
+        407.3,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.7,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_05",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A23",
+      "row": 1,
+      "col": 5,
+      "polygon": [
+        [
+          443.6,
+          362.0
+        ],
+        [
+          516.6,
+          362.0
+        ],
+        [
+          516.6,
+          511.0
+        ],
+        [
+          443.6,
+          511.0
+        ]
+      ],
+      "centroid": [
+        480.1,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.9,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_06",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A24",
+      "row": 1,
+      "col": 6,
+      "polygon": [
+        [
+          516.6,
+          362.0
+        ],
+        [
+          589.0,
+          362.0
+        ],
+        [
+          589.0,
+          511.0
+        ],
+        [
+          516.6,
+          511.0
+        ]
+      ],
+      "centroid": [
+        552.8,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.4,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_07",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A25",
+      "row": 1,
+      "col": 7,
+      "polygon": [
+        [
+          589.0,
+          362.0
+        ],
+        [
+          661.7,
+          362.0
+        ],
+        [
+          661.7,
+          511.0
+        ],
+        [
+          589.0,
+          511.0
+        ]
+      ],
+      "centroid": [
+        625.4,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.7,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_08",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A26",
+      "row": 1,
+      "col": 8,
+      "polygon": [
+        [
+          661.7,
+          362.0
+        ],
+        [
+          736.2,
+          362.0
+        ],
+        [
+          736.2,
+          511.0
+        ],
+        [
+          661.7,
+          511.0
+        ]
+      ],
+      "centroid": [
+        699.0,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 74.5,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_09",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A27",
+      "row": 1,
+      "col": 9,
+      "polygon": [
+        [
+          736.2,
+          362.0
+        ],
+        [
+          808.9,
+          362.0
+        ],
+        [
+          808.9,
+          511.0
+        ],
+        [
+          736.2,
+          511.0
+        ]
+      ],
+      "centroid": [
+        772.5,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.7,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_10",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A28",
+      "row": 1,
+      "col": 10,
+      "polygon": [
+        [
+          808.9,
+          362.0
+        ],
+        [
+          882.9,
+          362.0
+        ],
+        [
+          882.9,
+          511.0
+        ],
+        [
+          808.9,
+          511.0
+        ]
+      ],
+      "centroid": [
+        845.9,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 74.0,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_11",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A29",
+      "row": 1,
+      "col": 11,
+      "polygon": [
+        [
+          882.9,
+          362.0
+        ],
+        [
+          955.2,
+          362.0
+        ],
+        [
+          955.2,
+          511.0
+        ],
+        [
+          882.9,
+          511.0
+        ]
+      ],
+      "centroid": [
+        919.1,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.4,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_12",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A30",
+      "row": 1,
+      "col": 12,
+      "polygon": [
+        [
+          955.2,
+          362.0
+        ],
+        [
+          1027.9,
+          362.0
+        ],
+        [
+          1027.9,
+          511.0
+        ],
+        [
+          955.2,
+          511.0
+        ]
+      ],
+      "centroid": [
+        991.6,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.7,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_13",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A31",
+      "row": 1,
+      "col": 13,
+      "polygon": [
+        [
+          1027.9,
+          362.0
+        ],
+        [
+          1099.1,
+          362.0
+        ],
+        [
+          1099.1,
+          511.0
+        ],
+        [
+          1027.9,
+          511.0
+        ]
+      ],
+      "centroid": [
+        1063.5,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.2,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_14",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A32",
+      "row": 1,
+      "col": 14,
+      "polygon": [
+        [
+          1099.1,
+          362.0
+        ],
+        [
+          1172.3,
+          362.0
+        ],
+        [
+          1172.3,
+          511.0
+        ],
+        [
+          1099.1,
+          511.0
+        ]
+      ],
+      "centroid": [
+        1135.7,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.2,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_15",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A33",
+      "row": 1,
+      "col": 15,
+      "polygon": [
+        [
+          1172.3,
+          362.0
+        ],
+        [
+          1244.1,
+          362.0
+        ],
+        [
+          1244.1,
+          511.0
+        ],
+        [
+          1172.3,
+          511.0
+        ]
+      ],
+      "centroid": [
+        1208.2,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.8,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_16",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A34",
+      "row": 1,
+      "col": 16,
+      "polygon": [
+        [
+          1244.1,
+          362.0
+        ],
+        [
+          1315.8,
+          362.0
+        ],
+        [
+          1315.8,
+          511.0
+        ],
+        [
+          1244.1,
+          511.0
+        ]
+      ],
+      "centroid": [
+        1279.9,
+        436.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.6,
+      "height_px": 149.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_17",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A35",
+      "row": 2,
+      "col": 0,
+      "polygon": [
+        [
+          81.3,
+          620.0
+        ],
+        [
+          152.6,
+          620.0
+        ],
+        [
+          152.6,
+          771.0
+        ],
+        [
+          81.3,
+          771.0
+        ]
+      ],
+      "centroid": [
+        117.0,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.2,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_01",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A36",
+      "row": 2,
+      "col": 1,
+      "polygon": [
+        [
+          152.6,
+          620.0
+        ],
+        [
+          226.1,
+          620.0
+        ],
+        [
+          226.1,
+          771.0
+        ],
+        [
+          152.6,
+          771.0
+        ]
+      ],
+      "centroid": [
+        189.3,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.5,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_02",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A37",
+      "row": 2,
+      "col": 2,
+      "polygon": [
+        [
+          226.1,
+          620.0
+        ],
+        [
+          297.3,
+          620.0
+        ],
+        [
+          297.3,
+          771.0
+        ],
+        [
+          226.1,
+          771.0
+        ]
+      ],
+      "centroid": [
+        261.7,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.2,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_03",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A38",
+      "row": 2,
+      "col": 3,
+      "polygon": [
+        [
+          297.3,
+          620.0
+        ],
+        [
+          369.9,
+          620.0
+        ],
+        [
+          369.9,
+          771.0
+        ],
+        [
+          297.3,
+          771.0
+        ]
+      ],
+      "centroid": [
+        333.6,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.6,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_04",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A39",
+      "row": 2,
+      "col": 4,
+      "polygon": [
+        [
+          369.9,
+          620.0
+        ],
+        [
+          442.8,
+          620.0
+        ],
+        [
+          442.8,
+          771.0
+        ],
+        [
+          369.9,
+          771.0
+        ]
+      ],
+      "centroid": [
+        406.3,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.8,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_05",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A40",
+      "row": 2,
+      "col": 5,
+      "polygon": [
+        [
+          442.8,
+          620.0
+        ],
+        [
+          517.1,
+          620.0
+        ],
+        [
+          517.1,
+          771.0
+        ],
+        [
+          442.8,
+          771.0
+        ]
+      ],
+      "centroid": [
+        479.9,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 74.3,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_06",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A41",
+      "row": 2,
+      "col": 6,
+      "polygon": [
+        [
+          517.1,
+          620.0
+        ],
+        [
+          588.6,
+          620.0
+        ],
+        [
+          588.6,
+          771.0
+        ],
+        [
+          517.1,
+          771.0
+        ]
+      ],
+      "centroid": [
+        552.8,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.5,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_07",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A42",
+      "row": 2,
+      "col": 7,
+      "polygon": [
+        [
+          588.6,
+          620.0
+        ],
+        [
+          663.4,
+          620.0
+        ],
+        [
+          663.4,
+          771.0
+        ],
+        [
+          588.6,
+          771.0
+        ]
+      ],
+      "centroid": [
+        626.0,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 74.8,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_08",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A43",
+      "row": 2,
+      "col": 8,
+      "polygon": [
+        [
+          663.4,
+          620.0
+        ],
+        [
+          735.9,
+          620.0
+        ],
+        [
+          735.9,
+          771.0
+        ],
+        [
+          663.4,
+          771.0
+        ]
+      ],
+      "centroid": [
+        699.7,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.5,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_09",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A44",
+      "row": 2,
+      "col": 9,
+      "polygon": [
+        [
+          735.9,
+          620.0
+        ],
+        [
+          809.6,
+          620.0
+        ],
+        [
+          809.6,
+          771.0
+        ],
+        [
+          735.9,
+          771.0
+        ]
+      ],
+      "centroid": [
+        772.8,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.7,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_10",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A45",
+      "row": 2,
+      "col": 10,
+      "polygon": [
+        [
+          809.6,
+          620.0
+        ],
+        [
+          882.7,
+          620.0
+        ],
+        [
+          882.7,
+          771.0
+        ],
+        [
+          809.6,
+          771.0
+        ]
+      ],
+      "centroid": [
+        846.2,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.1,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_11",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A46",
+      "row": 2,
+      "col": 11,
+      "polygon": [
+        [
+          882.7,
+          620.0
+        ],
+        [
+          956.2,
+          620.0
+        ],
+        [
+          956.2,
+          771.0
+        ],
+        [
+          882.7,
+          771.0
+        ]
+      ],
+      "centroid": [
+        919.5,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.5,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_12",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A47",
+      "row": 2,
+      "col": 12,
+      "polygon": [
+        [
+          956.2,
+          620.0
+        ],
+        [
+          1029.6,
+          620.0
+        ],
+        [
+          1029.6,
+          771.0
+        ],
+        [
+          956.2,
+          771.0
+        ]
+      ],
+      "centroid": [
+        992.9,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 73.4,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_13",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A48",
+      "row": 2,
+      "col": 13,
+      "polygon": [
+        [
+          1029.6,
+          620.0
+        ],
+        [
+          1102.2,
+          620.0
+        ],
+        [
+          1102.2,
+          771.0
+        ],
+        [
+          1029.6,
+          771.0
+        ]
+      ],
+      "centroid": [
+        1065.9,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 72.6,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_14",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A49",
+      "row": 2,
+      "col": 14,
+      "polygon": [
+        [
+          1102.2,
+          620.0
+        ],
+        [
+          1173.7,
+          620.0
+        ],
+        [
+          1173.7,
+          771.0
+        ],
+        [
+          1102.2,
+          771.0
+        ]
+      ],
+      "centroid": [
+        1138.0,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.5,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_15",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A50",
+      "row": 2,
+      "col": 15,
+      "polygon": [
+        [
+          1173.7,
+          620.0
+        ],
+        [
+          1244.5,
+          620.0
+        ],
+        [
+          1244.5,
+          771.0
+        ],
+        [
+          1173.7,
+          771.0
+        ]
+      ],
+      "centroid": [
+        1209.1,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 70.8,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_16",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A51",
+      "row": 2,
+      "col": 16,
+      "polygon": [
+        [
+          1244.5,
+          620.0
+        ],
+        [
+          1316.4,
+          620.0
+        ],
+        [
+          1316.4,
+          771.0
+        ],
+        [
+          1244.5,
+          771.0
+        ]
+      ],
+      "centroid": [
+        1280.4,
+        695.5
+      ],
+      "orientation_deg": -90.0,
+      "width_px": 71.9,
+      "height_px": 151.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_17",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A52",
+      "row": 3,
+      "col": 0,
+      "polygon": [
+        [
+          86.2,
+          965.0
+        ],
+        [
+          158.1,
+          965.0
+        ],
+        [
+          158.1,
+          1124.0
+        ],
+        [
+          86.2,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        122.2,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.8,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_01",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A53",
+      "row": 3,
+      "col": 1,
+      "polygon": [
+        [
+          158.1,
+          965.0
+        ],
+        [
+          229.3,
+          965.0
+        ],
+        [
+          229.3,
+          1124.0
+        ],
+        [
+          158.1,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        193.7,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.2,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_02",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A54",
+      "row": 3,
+      "col": 2,
+      "polygon": [
+        [
+          229.3,
+          965.0
+        ],
+        [
+          301.6,
+          965.0
+        ],
+        [
+          301.6,
+          1124.0
+        ],
+        [
+          229.3,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        265.4,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.3,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_03",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A55",
+      "row": 3,
+      "col": 3,
+      "polygon": [
+        [
+          301.6,
+          965.0
+        ],
+        [
+          372.3,
+          965.0
+        ],
+        [
+          372.3,
+          1124.0
+        ],
+        [
+          301.6,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        336.9,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 70.7,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_04",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A56",
+      "row": 3,
+      "col": 4,
+      "polygon": [
+        [
+          372.3,
+          965.0
+        ],
+        [
+          445.3,
+          965.0
+        ],
+        [
+          445.3,
+          1124.0
+        ],
+        [
+          372.3,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        408.8,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.0,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_05",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A57",
+      "row": 3,
+      "col": 5,
+      "polygon": [
+        [
+          445.3,
+          965.0
+        ],
+        [
+          517.9,
+          965.0
+        ],
+        [
+          517.9,
+          1124.0
+        ],
+        [
+          445.3,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        481.6,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.6,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_06",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A58",
+      "row": 3,
+      "col": 6,
+      "polygon": [
+        [
+          517.9,
+          965.0
+        ],
+        [
+          591.0,
+          965.0
+        ],
+        [
+          591.0,
+          1124.0
+        ],
+        [
+          517.9,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        554.5,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.1,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_07",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A59",
+      "row": 3,
+      "col": 7,
+      "polygon": [
+        [
+          591.0,
+          965.0
+        ],
+        [
+          665.1,
+          965.0
+        ],
+        [
+          665.1,
+          1124.0
+        ],
+        [
+          591.0,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        628.0,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 74.1,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_08",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A60",
+      "row": 3,
+      "col": 8,
+      "polygon": [
+        [
+          665.1,
+          965.0
+        ],
+        [
+          737.0,
+          965.0
+        ],
+        [
+          737.0,
+          1124.0
+        ],
+        [
+          665.1,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        701.0,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.9,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_09",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A61",
+      "row": 3,
+      "col": 9,
+      "polygon": [
+        [
+          737.0,
+          965.0
+        ],
+        [
+          810.1,
+          965.0
+        ],
+        [
+          810.1,
+          1124.0
+        ],
+        [
+          737.0,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        773.6,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.1,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_10",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A62",
+      "row": 3,
+      "col": 10,
+      "polygon": [
+        [
+          810.1,
+          965.0
+        ],
+        [
+          883.1,
+          965.0
+        ],
+        [
+          883.1,
+          1124.0
+        ],
+        [
+          810.1,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        846.6,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.0,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_11",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A63",
+      "row": 3,
+      "col": 11,
+      "polygon": [
+        [
+          883.1,
+          965.0
+        ],
+        [
+          956.1,
+          965.0
+        ],
+        [
+          956.1,
+          1124.0
+        ],
+        [
+          883.1,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        919.6,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 73.0,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_12",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A64",
+      "row": 3,
+      "col": 12,
+      "polygon": [
+        [
+          956.1,
+          965.0
+        ],
+        [
+          1028.9,
+          965.0
+        ],
+        [
+          1028.9,
+          1124.0
+        ],
+        [
+          956.1,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        992.5,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 72.8,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_13",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A65",
+      "row": 3,
+      "col": 13,
+      "polygon": [
+        [
+          1028.9,
+          965.0
+        ],
+        [
+          1100.6,
+          965.0
+        ],
+        [
+          1100.6,
+          1124.0
+        ],
+        [
+          1028.9,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        1064.8,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.7,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_14",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A66",
+      "row": 3,
+      "col": 14,
+      "polygon": [
+        [
+          1100.6,
+          965.0
+        ],
+        [
+          1172.5,
+          965.0
+        ],
+        [
+          1172.5,
+          1124.0
+        ],
+        [
+          1100.6,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        1136.5,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 71.9,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_15",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A67",
+      "row": 3,
+      "col": 15,
+      "polygon": [
+        [
+          1172.5,
+          965.0
+        ],
+        [
+          1242.9,
+          965.0
+        ],
+        [
+          1242.9,
+          1124.0
+        ],
+        [
+          1172.5,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        1207.7,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 70.4,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_16",
+      "detection_source": "cv_detected"
+    },
+    {
+      "space_id": "A68",
+      "row": 3,
+      "col": 16,
+      "polygon": [
+        [
+          1242.9,
+          965.0
+        ],
+        [
+          1313.6,
+          965.0
+        ],
+        [
+          1313.6,
+          1124.0
+        ],
+        [
+          1242.9,
+          1124.0
+        ]
+      ],
+      "centroid": [
+        1278.2,
+        1044.5
+      ],
+      "orientation_deg": 90.0,
+      "width_px": 70.7,
+      "height_px": 159.0,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_17",
+      "detection_source": "cv_detected"
+    }
+  ]
+}

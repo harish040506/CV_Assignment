@@ -1,0 +1,17 @@
+{
+  "source_name": "Wikimedia Commons - File:Aerial view of an empty car parking lot.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_an_empty_car_parking_lot.jpg",
+  "original_download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Aerial_view_of_an_empty_car_parking_lot.jpg",
+  "author": "Gabriel Picard",
+  "license": "CC BY-SA 4.0",
+  "original_source_dimensions": [
+    4750,
+    3164
+  ],
+  "working_original_dimensions": [
+    1920,
+    1279
+  ],
+  "perspective": "Near-vertical top-down (nadir) aerial photograph",
+  "suitability_notes": "Compact rectangular asphalt bays separated by grass medians, minimal shadows, crisp white divider lines, 1 stationary dark sedan for honest static occupancy detection, surrounding margins on all 4 sides."
+}

@@ -1,0 +1,726 @@
+{
+  "updated_at": "2026-12-20T22:39:54",
+  "space_count": 20,
+  "spaces": [
+    {
+      "space_id": "A01",
+      "row": 0,
+      "col": 0,
+      "polygon": [
+        [
+          120.7,
+          93.0
+        ],
+        [
+          189.5,
+          93.0
+        ],
+        [
+          189.5,
+          216.1
+        ],
+        [
+          120.7,
+          216.1
+        ]
+      ],
+      "centroid": [
+        155.1,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 68.8,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_01",
+      "detection_source": "cv_detected",
+      "confidence": 0.93,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A02",
+      "row": 0,
+      "col": 1,
+      "polygon": [
+        [
+          189.5,
+          93.0
+        ],
+        [
+          250.2,
+          93.0
+        ],
+        [
+          250.2,
+          216.1
+        ],
+        [
+          189.5,
+          216.1
+        ]
+      ],
+      "centroid": [
+        219.9,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 60.6,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_02",
+      "detection_source": "cv_detected",
+      "confidence": 0.972,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A03",
+      "row": 0,
+      "col": 2,
+      "polygon": [
+        [
+          250.2,
+          93.0
+        ],
+        [
+          314.4,
+          93.0
+        ],
+        [
+          314.4,
+          216.1
+        ],
+        [
+          250.2,
+          216.1
+        ]
+      ],
+      "centroid": [
+        282.3,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 64.2,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_03",
+      "detection_source": "cv_detected",
+      "confidence": 0.96,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A04",
+      "row": 0,
+      "col": 3,
+      "polygon": [
+        [
+          314.4,
+          93.0
+        ],
+        [
+          373.4,
+          93.0
+        ],
+        [
+          373.4,
+          216.1
+        ],
+        [
+          314.4,
+          216.1
+        ]
+      ],
+      "centroid": [
+        343.9,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 59.0,
+      "height_px": 123.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "U_04",
+      "detection_source": "cv_detected",
+      "confidence": 0.876,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A05",
+      "row": 0,
+      "col": 4,
+      "polygon": [
+        [
+          373.4,
+          93.0
+        ],
+        [
+          443.0,
+          93.0
+        ],
+        [
+          443.0,
+          216.1
+        ],
+        [
+          373.4,
+          216.1
+        ]
+      ],
+      "centroid": [
+        408.2,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 69.6,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_05",
+      "detection_source": "cv_detected",
+      "confidence": 0.919,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A06",
+      "row": 0,
+      "col": 5,
+      "polygon": [
+        [
+          443.0,
+          93.0
+        ],
+        [
+          488.3,
+          93.0
+        ],
+        [
+          488.3,
+          216.1
+        ],
+        [
+          443.0,
+          216.1
+        ]
+      ],
+      "centroid": [
+        465.7,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 45.3,
+      "height_px": 123.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "U_06",
+      "detection_source": "cv_detected",
+      "confidence": 0.763,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A07",
+      "row": 0,
+      "col": 6,
+      "polygon": [
+        [
+          488.3,
+          93.0
+        ],
+        [
+          551.5,
+          93.0
+        ],
+        [
+          551.5,
+          216.1
+        ],
+        [
+          488.3,
+          216.1
+        ]
+      ],
+      "centroid": [
+        519.9,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 63.1,
+      "height_px": 123.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "U_07",
+      "detection_source": "cv_detected",
+      "confidence": 0.887,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A08",
+      "row": 0,
+      "col": 7,
+      "polygon": [
+        [
+          551.5,
+          93.0
+        ],
+        [
+          616.2,
+          93.0
+        ],
+        [
+          616.2,
+          216.1
+        ],
+        [
+          551.5,
+          216.1
+        ]
+      ],
+      "centroid": [
+        583.8,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 64.8,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_08",
+      "detection_source": "cv_detected",
+      "confidence": 0.959,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A09",
+      "row": 0,
+      "col": 8,
+      "polygon": [
+        [
+          616.2,
+          93.0
+        ],
+        [
+          684.9,
+          93.0
+        ],
+        [
+          684.9,
+          216.1
+        ],
+        [
+          616.2,
+          216.1
+        ]
+      ],
+      "centroid": [
+        650.6,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 68.6,
+      "height_px": 123.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "U_09",
+      "detection_source": "cv_detected",
+      "confidence": 0.931,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A10",
+      "row": 0,
+      "col": 9,
+      "polygon": [
+        [
+          684.9,
+          93.0
+        ],
+        [
+          737.9,
+          93.0
+        ],
+        [
+          737.9,
+          216.1
+        ],
+        [
+          684.9,
+          216.1
+        ]
+      ],
+      "centroid": [
+        711.4,
+        154.6
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 53.0,
+      "height_px": 123.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "U_10",
+      "detection_source": "cv_detected",
+      "confidence": 0.845,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A11",
+      "row": 1,
+      "col": 0,
+      "polygon": [
+        [
+          127.1,
+          269.9
+        ],
+        [
+          188.6,
+          269.9
+        ],
+        [
+          188.6,
+          399.0
+        ],
+        [
+          127.1,
+          399.0
+        ]
+      ],
+      "centroid": [
+        157.8,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 61.5,
+      "height_px": 129.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "L_01",
+      "detection_source": "cv_detected",
+      "confidence": 0.968,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A12",
+      "row": 1,
+      "col": 1,
+      "polygon": [
+        [
+          188.6,
+          269.9
+        ],
+        [
+          250.0,
+          269.9
+        ],
+        [
+          250.0,
+          399.0
+        ],
+        [
+          188.6,
+          399.0
+        ]
+      ],
+      "centroid": [
+        219.3,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 61.4,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_02",
+      "detection_source": "cv_detected",
+      "confidence": 0.916,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A13",
+      "row": 1,
+      "col": 2,
+      "polygon": [
+        [
+          250.0,
+          269.9
+        ],
+        [
+          311.6,
+          269.9
+        ],
+        [
+          311.6,
+          399.0
+        ],
+        [
+          250.0,
+          399.0
+        ]
+      ],
+      "centroid": [
+        280.8,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 61.6,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_03",
+      "detection_source": "cv_detected",
+      "confidence": 0.854,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A14",
+      "row": 1,
+      "col": 3,
+      "polygon": [
+        [
+          311.6,
+          269.9
+        ],
+        [
+          376.8,
+          269.9
+        ],
+        [
+          376.8,
+          399.0
+        ],
+        [
+          311.6,
+          399.0
+        ]
+      ],
+      "centroid": [
+        344.2,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 65.2,
+      "height_px": 129.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "L_04",
+      "detection_source": "cv_detected",
+      "confidence": 0.836,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A15",
+      "row": 1,
+      "col": 4,
+      "polygon": [
+        [
+          376.8,
+          269.9
+        ],
+        [
+          427.7,
+          269.9
+        ],
+        [
+          427.7,
+          399.0
+        ],
+        [
+          376.8,
+          399.0
+        ]
+      ],
+      "centroid": [
+        402.3,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 50.9,
+      "height_px": 129.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "L_05",
+      "detection_source": "cv_detected",
+      "confidence": 0.751,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A16",
+      "row": 1,
+      "col": 5,
+      "polygon": [
+        [
+          427.7,
+          269.9
+        ],
+        [
+          488.5,
+          269.9
+        ],
+        [
+          488.5,
+          399.0
+        ],
+        [
+          427.7,
+          399.0
+        ]
+      ],
+      "centroid": [
+        458.1,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 60.8,
+      "height_px": 129.1,
+      "static_occupancy": "OCCUPIED",
+      "access_node_id": "L_06",
+      "detection_source": "cv_detected",
+      "confidence": 0.849,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A17",
+      "row": 1,
+      "col": 6,
+      "polygon": [
+        [
+          488.5,
+          269.9
+        ],
+        [
+          554.1,
+          269.9
+        ],
+        [
+          554.1,
+          399.0
+        ],
+        [
+          488.5,
+          399.0
+        ]
+      ],
+      "centroid": [
+        521.3,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 65.7,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_07",
+      "detection_source": "cv_detected",
+      "confidence": 0.805,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A18",
+      "row": 1,
+      "col": 7,
+      "polygon": [
+        [
+          554.1,
+          269.9
+        ],
+        [
+          614.9,
+          269.9
+        ],
+        [
+          614.9,
+          399.0
+        ],
+        [
+          554.1,
+          399.0
+        ]
+      ],
+      "centroid": [
+        584.5,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 60.8,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_08",
+      "detection_source": "cv_detected",
+      "confidence": 0.837,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A19",
+      "row": 1,
+      "col": 8,
+      "polygon": [
+        [
+          614.9,
+          269.9
+        ],
+        [
+          676.2,
+          269.9
+        ],
+        [
+          676.2,
+          399.0
+        ],
+        [
+          614.9,
+          399.0
+        ]
+      ],
+      "centroid": [
+        645.5,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 61.2,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_09",
+      "detection_source": "cv_detected",
+      "confidence": 0.92,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    },
+    {
+      "space_id": "A20",
+      "row": 1,
+      "col": 9,
+      "polygon": [
+        [
+          676.2,
+          269.9
+        ],
+        [
+          737.1,
+          269.9
+        ],
+        [
+          737.1,
+          399.0
+        ],
+        [
+          676.2,
+          399.0
+        ]
+      ],
+      "centroid": [
+        706.6,
+        334.4
+      ],
+      "orientation_deg": 89.7,
+      "width_px": 61.0,
+      "height_px": 129.1,
+      "static_occupancy": "AVAILABLE",
+      "access_node_id": "L_10",
+      "detection_source": "cv_detected",
+      "confidence": 0.968,
+      "detection_method": "stripe_pair_lattice",
+      "is_inferred": false
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "vehicle_id_range": [
+    0,
+    39
+  ],
+  "reference_ids": [
+    40,
+    41,
+    42,
+    43
+  ],
+  "landmarks": {
+    "44": {
+      "marker_id": 44,
+      "category": "LANDMARK",
+      "role": "entrance_checkpoint",
+      "landmark_name": "Entrance Checkpoint",
+      "expected_facility_pos": null,
+      "radius_px": 55.0,
+      "detection_requirements": "Visible facing approaching vehicles at entry gate (+X inward)",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    },
+    "45": {
+      "marker_id": 45,
+      "category": "LANDMARK",
+      "role": "exit_checkpoint",
+      "landmark_name": "Exit Checkpoint",
+      "expected_facility_pos": null,
+      "radius_px": 55.0,
+      "detection_requirements": "Visible at exit gate verifying outward departure crossing",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    },
+    "46": {
+      "marker_id": 46,
+      "category": "LANDMARK",
+      "role": "central_junction",
+      "landmark_name": "Central Junction",
+      "expected_facility_pos": null,
+      "radius_px": 68.0,
+      "detection_requirements": "Optional corridor midpoint traffic monitoring anchor",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    },
+    "47": {
+      "marker_id": 47,
+      "category": "LANDMARK",
+      "role": "west_junction",
+      "landmark_name": "West Junction",
+      "expected_facility_pos": null,
+      "radius_px": 68.0,
+      "detection_requirements": "Optional West corridor junction monitor (W_S/W_N)",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    },
+    "48": {
+      "marker_id": 48,
+      "category": "LANDMARK",
+      "role": "east_junction",
+      "landmark_name": "East Junction",
+      "expected_facility_pos": null,
+      "radius_px": 68.0,
+      "detection_requirements": "Optional East corridor junction monitor (E_S/E_N)",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    },
+    "49": {
+      "marker_id": 49,
+      "category": "LANDMARK",
+      "role": "exit_merge_zone",
+      "landmark_name": "Exit Merge Zone",
+      "expected_facility_pos": null,
+      "radius_px": 68.0,
+      "detection_requirements": "Optional Exit conflict-zone spatial monitor (advisory only)",
+      "enabled": false,
+      "recommended_size_cm": 5.0
+    }
+  }
+}

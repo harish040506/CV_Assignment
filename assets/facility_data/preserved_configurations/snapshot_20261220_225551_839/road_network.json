@@ -1,0 +1,247 @@
+{
+  "updated_at": "2026-12-20T22:50:42",
+  "entry_node": "ENTRANCE",
+  "exit_node": "EXIT",
+  "controlled_nodes": [
+    "W_N",
+    "W_S",
+    "E_N",
+    "E_S"
+  ],
+  "nodes": [
+    {
+      "node_id": "ENTRANCE",
+      "pos": [
+        247.8,
+        112.8
+      ],
+      "node_type": "entry"
+    },
+    {
+      "node_id": "EXIT",
+      "pos": [
+        248.2,
+        568.4
+      ],
+      "node_type": "exit"
+    },
+    {
+      "node_id": "W_N",
+      "pos": [
+        850.4,
+        144.3
+      ],
+      "node_type": "intersection"
+    },
+    {
+      "node_id": "W_S",
+      "pos": [
+        247.8,
+        144.8
+      ],
+      "node_type": "intersection"
+    },
+    {
+      "node_id": "E_N",
+      "pos": [
+        850.7,
+        535.9
+      ],
+      "node_type": "intersection"
+    },
+    {
+      "node_id": "E_S",
+      "pos": [
+        248.1,
+        536.4
+      ],
+      "node_type": "intersection"
+    },
+    {
+      "node_id": "L_01",
+      "pos": [
+        247.9,
+        311.2
+      ],
+      "node_type": "slot_access"
+    },
+    {
+      "node_id": "L_02",
+      "pos": [
+        248.0,
+        339.8
+      ],
+      "node_type": "slot_access"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": null,
+      "u": "ENTRANCE",
+      "v": "W_S",
+      "points": [
+        [
+          247.8,
+          112.8
+        ],
+        [
+          247.8,
+          144.8
+        ]
+      ],
+      "length_px": 32.000000000000014,
+      "direction": "oneway",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": null,
+      "u": "E_S",
+      "v": "EXIT",
+      "points": [
+        [
+          248.1,
+          536.4
+        ],
+        [
+          248.2,
+          568.4
+        ]
+      ],
+      "length_px": 32.000156249618534,
+      "direction": "oneway",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "West-Link",
+      "u": "W_S",
+      "v": "W_N",
+      "points": [
+        [
+          247.8,
+          144.8
+        ],
+        [
+          850.4,
+          144.3
+        ]
+      ],
+      "length_px": 602.6002074344149,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "East-Link",
+      "u": "E_N",
+      "v": "E_S",
+      "points": [
+        [
+          850.7,
+          535.9
+        ],
+        [
+          248.1,
+          536.4
+        ]
+      ],
+      "length_px": 602.600207434415,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "Upper-West",
+      "u": "W_N",
+      "v": "E_N",
+      "points": [
+        [
+          850.4,
+          144.3
+        ],
+        [
+          850.7,
+          535.9
+        ]
+      ],
+      "length_px": 391.6001149131598,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "Lower-West",
+      "u": "W_S",
+      "v": "L_01",
+      "points": [
+        [
+          247.8,
+          144.8
+        ],
+        [
+          247.9,
+          311.2
+        ]
+      ],
+      "length_px": 166.4000300480742,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "Lower-West",
+      "u": "L_01",
+      "v": "L_02",
+      "points": [
+        [
+          247.9,
+          311.2
+        ],
+        [
+          248.0,
+          339.8
+        ]
+      ],
+      "length_px": 28.60017482464052,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    },
+    {
+      "segment_id": "Lower-East",
+      "u": "L_02",
+      "v": "E_S",
+      "points": [
+        [
+          248.0,
+          339.8
+        ],
+        [
+          248.1,
+          536.4
+        ]
+      ],
+      "length_px": 196.60002543234827,
+      "direction": "both",
+      "capacity": 3.0,
+      "travel_cost": 0.0,
+      "blocked": false,
+      "congestion": 0.0
+    }
+  ]
+}
