@@ -1,4 +1,4 @@
-# Aerial-Image-Based & Classic Intelligent Parking Digital Twin
+# Vision-Based Smart Parking and Traffic Management System Using ArUco Markers
 
 ## 1. Project Overview
 
